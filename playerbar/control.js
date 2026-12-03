@@ -49,3 +49,18 @@ design.addEventListener("change",()=>save(visible));
 document.getElementById("show").addEventListener("click",()=>save(true));
 document.getElementById("hide").addEventListener("click",()=>save(false));
 listen();
+
+
+const bannerCopyButton=document.getElementById("copyPlayerbarBanner");
+bannerCopyButton?.addEventListener("click",async()=>{
+  const input=document.getElementById("playerbarBannerLink");
+  const status=document.getElementById("playerbarBannerStatus");
+  try{
+    await navigator.clipboard.writeText(input.value);
+    status.textContent="Lien copié !";
+  }catch(error){
+    input.focus();input.select();
+    const copied=document.execCommand("copy");
+    status.textContent=copied?"Lien copié !":"Copie impossible : sélectionne le lien manuellement.";
+  }
+});
