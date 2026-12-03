@@ -1278,3 +1278,169 @@ body{font-family:Inter,Arial,sans-serif}
     width:calc(100% - 170px) !important;
   }
 }
+
+
+/* Overlays OW / OW2 : reprise des positions des pages caster/ow.html et ow2.html */
+#playerBanner.design-ow,
+#playerBanner.design-ow2{
+  left:50% !important;
+  right:auto !important;
+  bottom:20px !important;
+  top:auto !important;
+  width:1350px !important;
+  height:120px !important;
+  min-height:0 !important;
+  max-width:none !important;
+  display:block !important;
+  padding:0 !important;
+  overflow:visible !important;
+  aspect-ratio:auto !important;
+  background:transparent !important;
+  clip-path:none !important;
+  filter:none !important;
+  transform:translateX(-50%) !important;
+}
+#playerBanner.design-ow > .banner-image,
+#playerBanner.design-ow2 > .banner-image{
+  display:block !important;
+  position:absolute !important;
+  z-index:0 !important;
+  left:0 !important;
+  right:auto !important;
+  top:auto !important;
+  bottom:0 !important;
+  width:100% !important;
+  height:auto !important;
+  object-fit:contain !important;
+  object-position:center bottom !important;
+}
+#playerBanner.design-ow > .brand,
+#playerBanner.design-ow2 > .brand,
+#playerBanner.design-ow > .hero-art,
+#playerBanner.design-ow2 > .hero-art,
+#playerBanner.design-ow > .frame,
+#playerBanner.design-ow2 > .frame,
+#playerBanner.design-ow > .ambient,
+#playerBanner.design-ow2 > .ambient,
+#playerBanner.design-ow > .swoosh,
+#playerBanner.design-ow2 > .swoosh,
+#playerBanner.design-ow > .light-pass,
+#playerBanner.design-ow2 > .light-pass,
+#playerBanner.design-ow > .end-cap,
+#playerBanner.design-ow2 > .end-cap{
+  display:none !important;
+}
+#playerBanner.design-ow:before,
+#playerBanner.design-ow:after,
+#playerBanner.design-ow2:before,
+#playerBanner.design-ow2:after{
+  display:none !important;
+  content:none !important;
+}
+#playerBanner.design-ow > .role-zone,
+#playerBanner.design-ow2 > .role-zone{
+  position:absolute !important;
+  z-index:5 !important;
+  left:50% !important;
+  top:23px !important;
+  right:auto !important;
+  bottom:auto !important;
+  width:100px !important;
+  height:auto !important;
+  margin:0 !important;
+  padding:0 !important;
+  transform:translateX(-50%) !important;
+  display:flex !important;
+  flex-direction:column !important;
+  align-items:center !important;
+  justify-content:center !important;
+  gap:0 !important;
+}
+#playerBanner.design-ow .role-zone:before,
+#playerBanner.design-ow2 .role-zone:before{
+  display:none !important;
+  content:none !important;
+}
+#playerBanner.design-ow .role-orbit,
+#playerBanner.design-ow2 .role-orbit{
+  position:relative !important;
+  width:100px !important;
+  height:50px !important;
+  flex:0 0 50px !important;
+  display:flex !important;
+  align-items:center !important;
+  justify-content:center !important;
+  border:0 !important;
+  border-radius:0 !important;
+  outline:0 !important;
+  background:transparent !important;
+  box-shadow:none !important;
+}
+#playerBanner.design-ow .role-orbit:before,
+#playerBanner.design-ow .role-orbit:after,
+#playerBanner.design-ow2 .role-orbit:before,
+#playerBanner.design-ow2 .role-orbit:after{
+  display:none !important;
+  content:none !important;
+}
+#playerBanner.design-ow .role-icon,
+#playerBanner.design-ow2 .role-icon{
+  width:100px !important;
+  height:50px !important;
+  object-fit:contain !important;
+  filter:drop-shadow(0 0 4px rgba(255,255,255,.6)) !important;
+}
+#playerBanner.design-ow .role-label,
+#playerBanner.design-ow2 .role-label{
+  display:block !important;
+  margin-top:-4px !important;
+  color:#fff !important;
+  font:italic 700 20px/1 'Rajdhani',sans-serif !important;
+  letter-spacing:1.5px !important;
+  text-align:center !important;
+  text-shadow:0 0 4px rgba(0,0,0,.8) !important;
+}
+#playerBanner.design-ow > .identity,
+#playerBanner.design-ow2 > .identity{
+  position:absolute !important;
+  z-index:6 !important;
+  left:1030px !important;
+  right:auto !important;
+  top:38px !important;
+  bottom:auto !important;
+  width:auto !important;
+  max-width:280px !important;
+  height:auto !important;
+  min-width:0 !important;
+  margin:0 !important;
+  padding:0 !important;
+  transform:none !important;
+  display:flex !important;
+  flex-direction:column !important;
+  align-items:flex-start !important;
+  justify-content:center !important;
+  gap:0 !important;
+}
+#playerBanner.design-ow .identity:before,
+#playerBanner.design-ow2 .identity:before,
+#playerBanner.design-ow .identity-kicker,
+#playerBanner.design-ow2 .identity-kicker,
+#playerBanner.design-ow .identity .hero-name,
+#playerBanner.design-ow2 .identity .hero-name{
+  display:none !important;
+  content:none !important;
+}
+#playerBanner.design-ow .player-name,
+#playerBanner.design-ow2 .player-name{
+  display:block !important;
+  max-width:100% !important;
+  color:#fff !important;
+  font:700 34px/28px 'Teko',sans-serif !important;
+  letter-spacing:2px !important;
+  text-align:left !important;
+  text-transform:uppercase !important;
+  white-space:nowrap !important;
+  overflow:hidden !important;
+  text-overflow:ellipsis !important;
+  text-shadow:0 0 8px rgba(255,255,255,.5),0 0 3px rgba(0,0,0,.8) !important;
+}
