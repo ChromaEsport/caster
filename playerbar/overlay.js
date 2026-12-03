@@ -47,7 +47,7 @@ if (!playerId) {
     const bannerImage = banner.querySelector(".banner-image");
     if (bannerImage) {
       bannerImage.src = design === "new-banner"
-        ? "../New_Banniere_eSport.png"
+        ? "../New_Banniere_Chroma.png"
         : "../Banniere_eSport_neon_futuriste.png";
     }
     if (!player.visible || !pseudo) {
