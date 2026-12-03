@@ -11,3 +11,18 @@ input:focus,select:focus{border-color:var(--mint);box-shadow:0 0 0 3px #8fecc922
 .actions{display:flex;gap:12px;margin-top:18px}button{border:0;border-radius:8px;padding:15px 20px;font-weight:800;letter-spacing:1px;cursor:pointer;text-transform:uppercase}
 .primary{background:var(--mint);color:var(--navy);flex:1}.secondary{background:#20344c;color:#fff}.status{font-size:12px;min-height:18px;margin-top:5px}
 footer{border-top:1px solid #8fecc922;padding-top:18px;font-size:10px;letter-spacing:3px;color:#8da4b5}footer span{color:var(--gold);padding:0 8px}
+
+
+/* Lien personnel OBS — visible après chargement du profil */
+.obs-link-panel{margin:0 0 26px;padding:20px;background:linear-gradient(135deg,rgba(60,145,149,.16),rgba(1,12,44,.4));border:1px solid rgba(143,236,201,.42);border-radius:12px}
+.obs-link-panel[hidden]{display:none}
+.obs-link-heading{display:flex;align-items:center;gap:10px;margin-bottom:9px}
+.obs-link-heading h2{margin:0;color:var(--mint);font-size:13px;letter-spacing:2px}
+.obs-link-dot{width:8px;height:8px;flex:0 0 8px;border-radius:50%;background:var(--mint);box-shadow:0 0 12px var(--mint)}
+.obs-link-panel>p{font-size:11px;line-height:1.55}
+.obs-link-panel strong{color:#fff}
+.obs-link-row{display:flex;gap:8px;margin-top:13px}
+.obs-link-row input{min-width:0;flex:1;height:42px;padding:0 10px;font-size:11px}
+.obs-link-row button{flex:0 0 auto;padding:0 15px;background:var(--mint);color:var(--navy);font-size:11px}
+.obs-link-status{min-height:15px;margin-top:8px!important;color:var(--mint)!important}
+@media(max-width:560px){.obs-link-row{flex-direction:column}.obs-link-row button{height:42px}}
