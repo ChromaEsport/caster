@@ -476,24 +476,6 @@ async function resetDraft(){
 
 }
 
-async function copyBannerLink() {
-    const input = document.getElementById("bannerLink");
-    const status = document.getElementById("bannerCopyStatus");
-    const link = input.value;
-
-    try {
-        await navigator.clipboard.writeText(link);
-        status.textContent = "Lien copié !";
-    } catch (error) {
-        input.focus();
-        input.select();
-        const copied = document.execCommand("copy");
-        status.textContent = copied
-            ? "Lien copié !"
-            : "Copiez le lien sélectionné manuellement.";
-    }
-}
-
 window.addScore1 = addScore1;
 window.removeScore1 = removeScore1;
 
@@ -512,4 +494,3 @@ window.setRoundResult = setRoundResult;
 
 window.resetDraft = resetDraft;
 
-window.copyBannerLink = copyBannerLink;
