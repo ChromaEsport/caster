@@ -33,7 +33,7 @@ function listen(){
     pseudo.value=data.pseudo||"";
     role.value=data.role||"TANK";
     hero.value=data.hero||"";
-    design.value=data.design||"broadcast";
+    design.value=["neon","new-banner"].includes(data.design)?data.design:"new-banner";
     visible=!!data.visible;
     ready=true;
     if(snap.exists() && data.pseudo) updateObsLink(id);
@@ -47,7 +47,7 @@ async function save(show){
   if(show&&!name){status.textContent="Renseigne ton pseudo avant l'affichage.";return;}
   ready=false;
   try{
-    await setDoc(doc(db,"playerbar",id),{playerId:id,pseudo:name,role:role.value,design:design.value,hero:hero.value,visible:show,updatedAt:Date.now()});
+    await setDoc(doc(db,"playerbar",id),{playerId:id,pseudo:name,role:role.value,design:design.value||"new-banner",hero:hero.value,visible:show,updatedAt:Date.now()});
     visible=show;ready=true;
     updateObsLink(id);
     status.textContent=show?"Ton bandeau est affiché en direct !":"Ton bandeau est masqué.";
