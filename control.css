@@ -452,3 +452,46 @@ margin-bottom: 10px;
 .control-header h1 {
     margin: 8px 0 16px;
 }
+
+
+/* Partage du bandeau OBS */
+.banner-share-card {
+    margin-top: 14px;
+}
+
+.banner-share-help {
+    margin: 8px 0 10px;
+    font-size: 12px;
+    line-height: 1.4;
+}
+
+.banner-link-row {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+}
+
+.banner-link-row input {
+    flex: 1;
+    min-width: 0;
+    margin: 0;
+    padding: 9px 6px;
+    font-size: 10px;
+    text-transform: none;
+}
+
+.banner-link-row .copy-link-btn {
+    flex: 0 0 82px;
+    width: 82px;
+    height: 36px;
+    border-radius: 8px;
+    font-size: 11px;
+    font-weight: bold;
+}
+
+.banner-copy-status {
+    min-height: 14px;
+    margin: 7px 0 0;
+    font-size: 11px;
+    color: #8fecc9;
+}
