@@ -1053,13 +1053,15 @@ body{font-family:Inter,Arial,sans-serif}
 
 /* Nouvelle structure : le visuel Néon est une image unique, les éléments joueur sont posés dessus */
 #playerBanner.design-neon{
-  background:transparent !important;
-  background-image:none !important;
-  clip-path:none !important;
-  filter:none !important;
-  overflow:visible !important;
-  height:auto !important;
-  aspect-ratio:2172 / 725 !important;
+    top: 700px;
+    background: transparent !important;
+    background-image: none !important;
+    clip-path: none !important;
+    filter: none !important;
+    overflow: visible !important;
+    height: auto !important;
+    aspect-ratio: 2172 / 725 !important;
+    position: absolute;
 }
 #playerBanner.design-neon > .banner-image{
   display:block !important;
@@ -1093,9 +1095,10 @@ body{font-family:Inter,Arial,sans-serif}
   display:none !important;
 }
 #playerBanner.design-neon > .role-zone{
-  left:50% !important;
-  top:62% !important;
-  transform:translate(-50%,-50%) !important;
+  top: 60% !important;
+    transform: translate(-50%, -50%) !important;
+    left: 500px !important;
+    position: absolute !important;
 }
 #playerBanner.design-neon > .identity{
   right:245px !important;
@@ -1111,12 +1114,16 @@ body{font-family:Inter,Arial,sans-serif}
 
 /* Ajustement final du bandeau Néon : contenu réellement placé dans sa partie basse */
 #playerBanner.design-neon > .role-zone{
-  top:80% !important;
-  transform:translate(-50%,-50%) !important;
+   top: 60% !important;
+    transform: translate(-50%, -50%) !important;
+    left: 500px !important;
+    position: absolute !important;
 }
 #playerBanner.design-neon > .identity{
-  top:80% !important;
-  transform:translateY(-50%) !important;
+ top: 62% !important;
+    transform: translateY(-50%) !important;
+    position: absolute ! important;
+    left: 400px !important;
 }
 
 /* Illustration du personnage : grand détourage vertical, sans cadre ni carte carrée */
