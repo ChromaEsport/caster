@@ -11,15 +11,3 @@ input:focus,select:focus{border-color:var(--mint);box-shadow:0 0 0 3px #8fecc922
 .actions{display:flex;gap:12px;margin-top:18px}button{border:0;border-radius:8px;padding:15px 20px;font-weight:800;letter-spacing:1px;cursor:pointer;text-transform:uppercase}
 .primary{background:var(--mint);color:var(--navy);flex:1}.secondary{background:#20344c;color:#fff}.status{font-size:12px;min-height:18px;margin-top:5px}
 footer{border-top:1px solid #8fecc922;padding-top:18px;font-size:10px;letter-spacing:3px;color:#8da4b5}footer span{color:var(--gold);padding:0 8px}
-
-
-/* Bannière Chroma et partage du lien OBS */
-.playerbar-banner{display:block;width:100%;max-height:150px;object-fit:contain;margin:0 auto 22px;filter:drop-shadow(0 0 12px rgba(60,145,149,.35))}
-.banner-share{padding:18px 0 4px;border-top:1px solid #8fecc933}
-.banner-share h2{margin:0 0 8px;color:var(--mint);font-size:13px;letter-spacing:2px}
-.banner-share p{font-size:11px;line-height:1.5}
-.banner-share-row{display:flex;gap:8px;margin-top:12px}
-.banner-share-row input{min-width:0;flex:1;height:42px;padding:0 10px;font-size:11px}
-.banner-share-row button{background:var(--mint);color:var(--navy);padding:0 16px;font-size:11px}
-.banner-share-status{min-height:16px;margin-top:7px!important;color:var(--mint)!important}
-@media(max-width:520px){.control-page{padding:14px}.panel{padding:22px}.banner-share-row{flex-direction:column}.banner-share-row button{height:42px}}
