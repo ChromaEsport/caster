@@ -1249,3 +1249,25 @@ body{font-family:Inter,Arial,sans-serif}
   }
   #playerBanner.design-neon > .hero-art img{padding:6px !important}
 }
+
+
+/* Playerbar : retrait du portrait du héros et de son médaillon circulaire */
+#playerBanner.design-neon > .hero-art{
+  display:none !important;
+}
+#playerBanner.design-neon > .identity{
+  right:5% !important;
+  width:min(650px,calc(100% - 500px)) !important;
+}
+@media(max-width:1100px){
+  #playerBanner.design-neon > .identity{
+    right:5% !important;
+    width:calc(100% - 390px) !important;
+  }
+}
+@media(max-width:700px){
+  #playerBanner.design-neon > .identity{
+    right:4% !important;
+    width:calc(100% - 170px) !important;
+  }
+}
