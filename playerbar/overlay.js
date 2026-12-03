@@ -10,7 +10,7 @@ const roleLabel = document.getElementById("roleLabel");
 const heroArt = document.getElementById("heroArt");
 const heroImage = document.getElementById("heroImage");
 const heroName = document.getElementById("heroName");
-const designs = ["neon", "new-banner"];
+const designs = ["neon", "new-banner", "ow", "ow2"];
 
 const roles = {
   TANK: { label: "TANK", icon: "../roles/tank.png", alt: "Icône Tank" },
@@ -46,7 +46,7 @@ if (!playerId) {
     banner.classList.add(design === "new-banner" ? "design-neon" : `design-${design}`);
     const bannerImage = banner.querySelector(".banner-image");
     if (bannerImage) {
-      bannerImage.src = design === "new-banner"
+      bannerImage.src = (design === "new-banner" || design === "ow")
         ? "../New_Banniere_Chroma.png"
         : "../Banniere_eSport_neon_futuriste.png";
     }
