@@ -2,7 +2,17 @@
 <!DOCTYPE html>
 <html lang="fr"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Chroma Esport — Espace joueur</title><link rel="stylesheet" href="style.css?v=20261121hero"></head>
 <body class="control-page"><main class="panel">
+<img class="playerbar-banner" src="../New_Banniere_eSport.png" alt="Bannière Chroma Esport">
 <header class="panel-head"><img src="../logo/logochroma.png" alt="Chroma Esport"><div><span class="kicker">CHROMA OVERWATCH</span><h1>Espace joueur</h1><p>Configure ton identification personnelle sur le stream.</p></div></header>
+<section class="banner-share">
+  <h2>BANDEAU CHROMA — OBS</h2>
+  <p>Copie ce lien dans une source Navigateur OBS pour afficher la bannière.</p>
+  <div class="banner-share-row">
+    <input id="playerbarBannerLink" type="text" value="https://chromaesport.github.io/caster/New_Banniere_eSport.png" readonly>
+    <button id="copyPlayerbarBanner" type="button">Copier</button>
+  </div>
+  <p id="playerbarBannerStatus" class="banner-share-status" aria-live="polite"></p>
+</section>
 <section class="editor">
 <label for="player-id">Ton identifiant personnel</label><input id="player-id" maxlength="24" placeholder="Ex. jk" autocomplete="off">
 <p class="hint">Garde le même identifiant à chaque utilisation. Il doit être unique et fourni par l'équipe Chroma.</p>
