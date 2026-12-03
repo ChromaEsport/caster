@@ -33,7 +33,7 @@ function listen(){
     pseudo.value=data.pseudo||"";
     role.value=data.role||"TANK";
     hero.value=data.hero||"";
-    design.value=["neon","new-banner"].includes(data.design)?data.design:"new-banner";
+    design.value=["neon","new-banner","ow","ow2"].includes(data.design)?data.design:"new-banner";
     visible=!!data.visible;
     ready=true;
     if(snap.exists() && data.pseudo) updateObsLink(id);
