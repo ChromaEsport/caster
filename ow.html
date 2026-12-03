@@ -53,20 +53,18 @@
     /* Calque pour le texte et les icônes */
     .hud-content {
       position: absolute;
-      bottom: 0;
-      left: 0;
+      inset: 0;
       width: 100%;
-      height: 52px;
+      height: 100%;
       z-index: 2;
-      display: flex;
-      align-items: center;
+      pointer-events: none;
     }
 
     /* --- CENTRE : ICÔNE + NOM DU RÔLE --- */
     .role-section {
       position: absolute;
       left: 50%;
-      top: -45px;
+      top: 23px;
       transform: translateX(-50%);
       display: flex;
       flex-direction: column;
@@ -111,11 +109,11 @@
     .player-section {
       position: absolute;
       left: 1030px;
-      bottom: 12px;
+      top: 38px;
+      bottom: auto;
       display: flex;
       align-items: center;
       justify-content: center;
-      top:-30px;
     }
 
     .player-name {
