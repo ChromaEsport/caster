@@ -2,7 +2,6 @@
 <html lang="fr">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Chroma Esport - Overlay Overwatch</title>
   <style>
     @import url('https://fonts.googleapis.com/css2?family=Teko:wght@600;700&family=Rajdhani:ital,wght@0,700;1,700&display=swap');
@@ -27,6 +26,7 @@
       position: relative;
     }
 
+    /* Conteneur principal ancré en bas de l'écran */
     .overlay-container {
       position: absolute;
       bottom: 20px;
@@ -39,6 +39,7 @@
       align-items: flex-end;
     }
 
+    /* Image de fond (votre PNG) */
     .banner-bg {
       position: absolute;
       bottom: 0;
@@ -49,6 +50,7 @@
       pointer-events: none;
     }
 
+    /* Calque pour le texte et les icônes */
     .hud-content {
       position: absolute;
       bottom: 0;
@@ -60,6 +62,7 @@
       align-items: center;
     }
 
+    /* --- CENTRE : ICÔNE + NOM DU RÔLE --- */
     .role-section {
       position: absolute;
       left: 50%;
@@ -100,9 +103,11 @@
       margin-top: 1px;
       text-shadow: 0 0 4px rgba(0, 0, 0, 0.8);
       position: relative;
-      top: -5px;
+      top:-5px;
+     
     }
 
+    /* --- DROITE : PSEUDO DU JOUEUR --- */
     .player-section {
       position: absolute;
       left: 1030px;
@@ -110,7 +115,7 @@
       display: flex;
       align-items: center;
       justify-content: center;
-      top: -30px;
+      top:-30px;
     }
 
     .player-name {
@@ -126,15 +131,19 @@
   </style>
 </head>
 <body>
+
   <div class="overlay-container">
+    <!-- Image de fond du bandeau -->
     <img src="New_Banniere_Chroma.png" alt="Bannière Chroma" class="banner-bg">
 
     <div class="hud-content">
+      <!-- AU MILIEU : Icône + Rôle -->
       <div class="role-section">
         <div class="role-icon" id="roleIcon"></div>
         <div class="role-name" id="roleName">DAMAGE</div>
       </div>
 
+      <!-- À DROITE : Pseudo du joueur -->
       <div class="player-section">
         <div class="player-name" id="playerName">JOUEUR</div>
       </div>
@@ -142,6 +151,7 @@
   </div>
 
   <script>
+    // SVG des icônes Overwatch 2
     const rolesSVG = {
       tank: `<svg viewBox="0 0 24 24"><path d="M12 2L4 5v6c0 5.55 3.84 10.74 8 12 4.16-1.26 8-6.45 8-12V5l-8-3z"/></svg>`,
       dps: `<svg viewBox="0 0 24 24"><path d="M7 2v11h3v9l7-12h-4l4-8H7z"/></svg>`,
@@ -156,13 +166,15 @@
       support: 'SUPPORT'
     };
 
+    // Lecture des variables dynamiques dans l'URL (?pseudo=...&role=...)
     const params = new URLSearchParams(window.location.search);
     const pseudo = params.get('pseudo') || 'JOUEUR';
     const roleKey = (params.get('role') || 'dps').toLowerCase();
 
+    // Injection dans le DOM
     document.getElementById('playerName').textContent = pseudo;
     document.getElementById('roleName').textContent = roleLabels[roleKey] || 'DAMAGE';
-    document.getElementById('roleIcon').innerHTML = rolesSVG[roleKey] || rolesSVG.dps;
+    document.getElementById('roleIcon').innerHTML = rolesSVG[roleKey] || rolesSVG['dps'];
   </script>
 </body>
 </html>
