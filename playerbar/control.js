@@ -36,6 +36,8 @@ function listen(){
     design.value=data.design||"broadcast";
     visible=!!data.visible;
     ready=true;
+    if(snap.exists() && data.pseudo) updateObsLink(id);
+    else updateObsLink("");
     status.textContent=visible?"Ton bandeau est actuellement affiché.":"Prêt — tu peux afficher ton bandeau.";
   },error=>{console.error(error);status.textContent="Connexion Firebase impossible.";});
 }
@@ -47,6 +49,7 @@ async function save(show){
   try{
     await setDoc(doc(db,"playerbar",id),{playerId:id,pseudo:name,role:role.value,design:design.value,hero:hero.value,visible:show,updatedAt:Date.now()});
     visible=show;ready=true;
+    updateObsLink(id);
     status.textContent=show?"Ton bandeau est affiché en direct !":"Ton bandeau est masqué.";
     const url=new URL(location.href);url.searchParams.set("id",id);history.replaceState({}, "",url);
   }catch(error){console.error(error);ready=true;status.textContent="Erreur d'enregistrement. Vérifie Firebase.";}
