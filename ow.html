@@ -166,6 +166,17 @@
       support: 'SUPPORT'
     };
 
+
+    .role-icon svg.support-icon {
+     transform: scale(1.6);
+     }
+
+    .role-icon svg.dps-icon {
+     transform: scale(1.6);
+     }
+    .role-icon svg.dammage-icon {
+     transform: scale(1.6);
+     }
     // Lecture des variables dynamiques dans l'URL (?pseudo=...&role=...)
     const params = new URLSearchParams(window.location.search);
     const pseudo = params.get('pseudo') || 'BEAM';
