@@ -12,7 +12,7 @@
 
   const heroParam = (params.get("heroes") || "").trim();
   const heroFromUrl = heroParam
-    ? heroParam.split(/[-_ ]+/).map(part => part ? part[0].toUpperCase() + part.slice(1).toLowerCase() : "").join("")
+    ? heroParam.replace(/\d+$/, "").split(/[-_ ]+/).map(part => part ? part[0].toUpperCase() + part.slice(1).toLowerCase() : "").join("")
     : "";
 
   const numberFromUrl = (params.get("number") || "").trim();
