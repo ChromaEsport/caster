@@ -86,7 +86,7 @@ body{font-family:Rajdhani,Arial,sans-serif}
    const role=roles[roleRaw]||roleRaw.toUpperCase();
    const heroRaw=(params.get("heroes"+i)||player.hero||"").trim();
    const heroSlug=heroRaw.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/[^a-z0-9_-]/g,"");
-   const heroName=heroRaw.toUpperCase();
+   const heroName=heroRaw.replace(/\d+$/, "").toUpperCase();
    const number=(params.get("number"+i)||player.heroNumber||String(i).padStart(2,"0")).trim();
    const status=(params.get("status"+i)||player.status||"").trim();
    const roleIcon=roleFiles[roleRaw] ? `<img class="role-icon" src="../roles/${roleFiles[roleRaw]}.png" alt="">` : "";
